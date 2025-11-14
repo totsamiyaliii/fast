@@ -1,0 +1,138 @@
+.detail-container {
+    display: flex;
+    gap: 50px;
+    padding: 40px 60px;
+    font-family: Inter, sans-serif;
+}
+
+/* LEFT SIDE */
+.left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.main-img {
+    width: 500px;
+    height: 360px;
+    object-fit: contain;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    background: #fff;
+    padding: 10px;
+}
+
+/* THUMBNAILS */
+.bottom-images {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.thumb {
+    width: 80px;
+    height: 60px;
+    object-fit: contain;
+    border: 1px solid #ddd;
+    padding: 5px;
+    border-radius: 8px;
+    cursor: pointer;
+    opacity: 0.7;
+    transition: 0.2s;
+}
+
+.thumb:hover,
+.thumb.active {
+    opacity: 1;
+    border-color: #ff8800;
+}
+
+/* RIGHT SIDE */
+
+.product-title {
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.rating {
+    margin: 10px 0;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.stars {
+    color: #ff9d00;
+    font-size: 16px;
+}
+
+.reviews {
+    color: gray;
+    font-size: 14px;
+}
+
+/* PRICE STYLE */
+.price-section {
+    margin: 15px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.new-price {
+    font-size: 32px;
+    color: #1a73e8;
+    font-weight: bold;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.discount {
+    background: #ff8800;
+    color: #fff;
+    padding: 4px 7px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.brand {
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+/* BUTTONS */
+.buttons {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+}
+
+.add {
+    background: orange;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    font-size: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.buy {
+    background: #1a73e8;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    font-size: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.description {
+    margin-top: 20px;
+    color: #444;
+    max-width: 500px;
+    line-height: 1.5;
+}
